@@ -1,0 +1,1174 @@
+{
+  "sample_size": 10,
+  "results": [
+    {
+      "variant": "base",
+      "config": {
+        "name": "base",
+        "app_boost": 1.0,
+        "page_boost": 1.5,
+        "focus_weight": 2.0,
+        "page_delta": 0
+      },
+      "pass_count": 0,
+      "avg_strict": 0.3,
+      "avg_relaxed": 0.5,
+      "avg_faithfulness": 0.3,
+      "app_hits": 0,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0082",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0074",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0081"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0553",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0542",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0596",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0558"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0523",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0529",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0533",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0595"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0520",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0537",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0455",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0572"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0529",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0595",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0533"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0529",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0523",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0533",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0595"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0529",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0595",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0533",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0668"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0163"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0418",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0408",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0401",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0380"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "app2",
+      "config": {
+        "name": "app2",
+        "app_boost": 2.0,
+        "page_boost": 1.5,
+        "focus_weight": 2.0,
+        "page_delta": 0
+      },
+      "pass_count": 5,
+      "avg_strict": 0.65,
+      "avg_relaxed": 0.65,
+      "avg_faithfulness": 0.9,
+      "app_hits": 22,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0082",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0074"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C23",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C14",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C1"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C5",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0523"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C7",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0520",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C10"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C26",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C17",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C8",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0529"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C20",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C11",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0163"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0418",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0408",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0401",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0380"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "app3",
+      "config": {
+        "name": "app3",
+        "app_boost": 3.0,
+        "page_boost": 1.5,
+        "focus_weight": 2.0,
+        "page_delta": 0
+      },
+      "pass_count": 5,
+      "avg_strict": 0.7,
+      "avg_relaxed": 0.7,
+      "avg_faithfulness": 0.9,
+      "app_hits": 27,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 0.0,
+          "relaxed": 0.0,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 2,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C13",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0082"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C23",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C14",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C1"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C5",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0523"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C7",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C10",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0520"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C26",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C17",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C8",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0529"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C20",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C11",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0163"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 0.0,
+          "pass": false,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0418",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0408"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0401"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "page3",
+      "config": {
+        "name": "page3",
+        "app_boost": 1.0,
+        "page_boost": 3.0,
+        "focus_weight": 2.0,
+        "page_delta": 0
+      },
+      "pass_count": 10,
+      "avg_strict": 0.9,
+      "avg_relaxed": 1.0,
+      "avg_faithfulness": 1.0,
+      "app_hits": 16,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0513",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0518",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0082"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C23",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C14",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C1"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C5",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0517"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C7",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0518",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0520"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C26",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C17",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C8",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 2,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C20",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C11",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0517"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0571",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0572"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0401"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "app3_page3",
+      "config": {
+        "name": "app3_page3",
+        "app_boost": 3.0,
+        "page_boost": 3.0,
+        "focus_weight": 2.0,
+        "page_delta": 0
+      },
+      "pass_count": 9,
+      "avg_strict": 0.85,
+      "avg_relaxed": 0.95,
+      "avg_faithfulness": 1.0,
+      "app_hits": 28,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 2,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0513",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C13",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C23",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C14",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C5",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0517"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C7",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C33",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C10",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C26",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C17",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C8",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C20",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C11",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0571"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "app3_page3_fw3",
+      "config": {
+        "name": "app3_page3_fw3",
+        "app_boost": 3.0,
+        "page_boost": 3.0,
+        "focus_weight": 3.0,
+        "page_delta": 0
+      },
+      "pass_count": 8,
+      "avg_strict": 0.8,
+      "avg_relaxed": 0.9,
+      "avg_faithfulness": 1.0,
+      "app_hits": 27,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 2,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0513",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C13",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C23",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C14",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C5",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0517"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C7",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C10",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C26",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C17",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C8",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C20",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C11",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0571",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "app3_page3_window",
+      "config": {
+        "name": "app3_page3_window",
+        "app_boost": 3.0,
+        "page_boost": 3.0,
+        "focus_weight": 2.0,
+        "page_delta": 1
+      },
+      "pass_count": 9,
+      "avg_strict": 0.85,
+      "avg_relaxed": 0.95,
+      "avg_faithfulness": 1.0,
+      "app_hits": 28,
+      "details": [
+        {
+          "id": "G051",
+          "strict": 0.5,
+          "relaxed": 0.5,
+          "faithfulness": 1.0,
+          "pass": false,
+          "app_in_top5": 2,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0513",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C13",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0508"
+          ]
+        },
+        {
+          "id": "G053",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C23",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C14",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C4",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1"
+          ]
+        },
+        {
+          "id": "G054",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C5",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0520"
+          ]
+        },
+        {
+          "id": "G056",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 4,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C7",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0520",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C33",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C10"
+          ]
+        },
+        {
+          "id": "G057",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C26",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C17",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C8",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C24",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C15"
+          ]
+        },
+        {
+          "id": "G058",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 3,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0516",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0515"
+          ]
+        },
+        {
+          "id": "G060",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 5,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C20",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C11",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C27",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C9",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-固定资产-P177_P178_C18"
+          ]
+        },
+        {
+          "id": "G061",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 0,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0562",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0387"
+          ]
+        },
+        {
+          "id": "G062",
+          "strict": 1.0,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0563",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0571"
+          ]
+        },
+        {
+          "id": "G063",
+          "strict": 0.5,
+          "relaxed": 1.0,
+          "faithfulness": 1.0,
+          "pass": true,
+          "app_in_top5": 1,
+          "top_chunk_ids": [
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-APP-其他综合收益-P193_P194_C1",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0564",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0567",
+            "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-SEC-0335"
+          ]
+        }
+      ]
+    }
+  ]
+}

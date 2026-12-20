@@ -1,0 +1,1042 @@
+{
+  "status": "completed",
+  "model": "BAAI/bge-reranker-base",
+  "sample_size": 150,
+  "runs": 1,
+  "top_k": 10,
+  "top_n": 5,
+  "rerank_off": {
+    "recall@5": 0.3867,
+    "mrr": 0.2948,
+    "context_precision": 0.1756
+  },
+  "rerank_on": {
+    "recall@5": 0.4,
+    "mrr": 0.2869,
+    "context_precision": 0.1827
+  },
+  "avg_rerank_latency_ms": 1238.51,
+  "p95_rerank_latency_ms": 1371.37,
+  "records": [
+    {
+      "id": "G001",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.4,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9972
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.7019
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.0409
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.013
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.013
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.4,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.995
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.8889
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.5558
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.0675
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0438
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9963
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.4065
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.2453
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.0486
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.008
+        }
+      ]
+    },
+    {
+      "id": "G004",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9971
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.4562
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.2374
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.1697
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0116
+        }
+      ]
+    },
+    {
+      "id": "G005",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9957
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.8377
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.1386
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.1068
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0286
+        }
+      ]
+    },
+    {
+      "id": "G006",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9967
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.2183
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.07
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.0072
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0051
+        }
+      ]
+    },
+    {
+      "id": "G007",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9967
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.6722
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.4735
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.3611
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0417
+        }
+      ]
+    },
+    {
+      "id": "G008",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9957
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.2155
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.149
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.0359
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.0282
+        }
+      ]
+    },
+    {
+      "id": "G009",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.998
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.1401
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.0304
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.0181
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.0124
+        }
+      ]
+    },
+    {
+      "id": "G010",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.4,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9987
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.6721
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.3485
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.214
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.0388
+        }
+      ]
+    },
+    {
+      "id": "G011",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9948
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.9566
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.9252
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.9209
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.8169
+        }
+      ]
+    },
+    {
+      "id": "G012",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9976
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.8519
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.6217
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.4606
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.3451
+        }
+      ]
+    },
+    {
+      "id": "G013",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9982
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.9487
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.6953
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.1762
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0839
+        }
+      ]
+    },
+    {
+      "id": "G014",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9953
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.6906
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.2102
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.1038
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.1034
+        }
+      ]
+    },
+    {
+      "id": "G015",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9974
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.577
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.5221
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.1472
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0821
+        }
+      ]
+    },
+    {
+      "id": "G016",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.6,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "page": 113
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9957
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.8466
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.62
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.0819
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.0346
+        }
+      ]
+    },
+    {
+      "id": "G017",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 0.2,
+      "context_precision": 0.2,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9957
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.94
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.8815
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.8793
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.6484
+        }
+      ]
+    },
+    {
+      "id": "G018",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 0.2,
+      "context_precision": 0.2,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9987
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.1446
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.0977
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.0667
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.0541
+        }
+      ]
+    },
+    {
+      "id": "G019",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 0.2,
+      "context_precision": 0.2,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9979
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.1814
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.0288
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "score": 0.0133
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.0115
+        }
+      ]
+    },
+    {
+      "id": "G020",
+      "type": "事实型",
+      "recall@5": 1.0,
+      "mrr": 0.25,
+      "context_precision": 0.2,
+      "top5_before": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "page": 111
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "page": 112
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C5",
+          "page": 113
+        }
+      ],
+      "top5_after": [
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C1",
+          "score": 0.9981
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C3",
+          "score": 0.3855
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C2",
+          "score": 0.0599
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C4",
+          "score": 0.0266
+        },
+        {
+          "chunk_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e-BS-P111_P113_C6",
+          "score": 0.0262
+        }
+      ]
+    }
+  ]
+}

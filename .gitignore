@@ -23,8 +23,27 @@ data/chunks/
 # backend 下任何 data 残留（代码与容器都使用项目根 data/）
 backend/data/
 
-# 评测产物
-data/evaluation/runs/
+# 评测产物：runs/ 默认全部忽略，仅放行 README / docs 中明确引用的评测证据文件。
+# 必须写成 runs/* 而非 runs/，否则父目录被忽略时子文件的 ! 例外不会生效。
+data/evaluation/runs/*
+!data/evaluation/runs/ABLATION_REPORT.md
+!data/evaluation/runs/baseline.json
+!data/evaluation/runs/ablation_rerank.json
+!data/evaluation/runs/ablation_rerank_newconfig.json
+!data/evaluation/runs/ablation_table_boost.json
+!data/evaluation/runs/badcase_experiments.json
+!data/evaluation/runs/fact_direct_check_20261218.json
+!data/evaluation/runs/report_eval_v2.json
+!data/evaluation/runs/report_eval_v2_rewrite_diagnosed.json
+!data/evaluation/runs/report_eval_v2_rewrite_diagnosed_focusw2.json
+!data/evaluation/runs/report_eval_v2_rewrite_diagnosed_focusw2_nopagehint.json
+!data/evaluation/runs/report_eval_v2_rewrite_diagnosed_focusw2_pb1.5.json
+!data/evaluation/runs/report_eval_v2_rewrite_diagnosed_focusw2_pb3.json
+!data/evaluation/runs/report_eval_v2_rewrite_diagnosed_focusw2_recallk100_tb3.json
+!data/evaluation/runs/report_eval_v3_rewrite_diagnosed_focusw2.json
+!data/evaluation/runs/report_eval_v3_rewrite_diagnosed_focusw2_negatives-included.json
+!data/evaluation/runs/system_eval_v2.json
+!data/evaluation/runs/system_eval_v3.json
 evaluation/results/*
 !evaluation/results/.gitkeep
 

@@ -1,0 +1,14 @@
+{
+  "run_id": "fact-direct-check-20261218",
+  "dataset": "golden_set_v2.jsonl",
+  "dataset_sha256": "cc4dcc22d8a5928f19d646581ffe25f6bac2cc65fb1991d61ef75936ae1e5323",
+  "method": "对数值型且命中 financial_facts 指标的题目调用 /api/ask 编排函数；注入会抛异常的 retriever/llm，验证是否走结构化直答，并比对标注答案中的金额与百分比 token",
+  "sample_size": 14,
+  "direct_answer_count": 14,
+  "matched_gold_token_count": 14,
+  "questions": [
+    "G071", "G074", "G075", "G080", "G083", "G089", "G092",
+    "G098", "G101", "G107", "G110", "V2-051", "V2-052", "V2-053"
+  ],
+  "status": "全部命中事实表直答，gold 中金额/百分比全部出现在答案中；同比均由 SQL yoy() 计算"
+}

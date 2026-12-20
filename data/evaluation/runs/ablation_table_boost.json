@@ -1,0 +1,164 @@
+{
+  "dataset_version": "v2",
+  "excludes": [
+    "无答案型",
+    "注入型"
+  ],
+  "boosts": [
+    1.0,
+    1.6,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "config": {
+    "dense_top_n": 100,
+    "focus_weight": 2.0,
+    "use_query_rewrite": true
+  },
+  "by_type": {
+    "boost_1": {
+      "事实型": {
+        "n": 60,
+        "recall@5": 0.3333,
+        "mrr": 0.1833
+      },
+      "数值型": {
+        "n": 50,
+        "recall@5": 0.6,
+        "mrr": 0.47
+      },
+      "跨页型": {
+        "n": 40,
+        "recall@5": 0.3875,
+        "mrr": 0.3437
+      }
+    },
+    "boost_1.6": {
+      "事实型": {
+        "n": 60,
+        "recall@5": 0.6833,
+        "mrr": 0.4425
+      },
+      "数值型": {
+        "n": 50,
+        "recall@5": 0.76,
+        "mrr": 0.5767
+      },
+      "跨页型": {
+        "n": 40,
+        "recall@5": 0.5125,
+        "mrr": 0.4792
+      }
+    },
+    "boost_2": {
+      "事实型": {
+        "n": 60,
+        "recall@5": 0.7667,
+        "mrr": 0.6603
+      },
+      "数值型": {
+        "n": 50,
+        "recall@5": 0.66,
+        "mrr": 0.61
+      },
+      "跨页型": {
+        "n": 40,
+        "recall@5": 0.5375,
+        "mrr": 0.5983
+      }
+    },
+    "boost_3": {
+      "事实型": {
+        "n": 60,
+        "recall@5": 0.7667,
+        "mrr": 0.7583
+      },
+      "数值型": {
+        "n": 50,
+        "recall@5": 0.66,
+        "mrr": 0.61
+      },
+      "跨页型": {
+        "n": 40,
+        "recall@5": 0.5375,
+        "mrr": 0.6471
+      }
+    },
+    "boost_4": {
+      "事实型": {
+        "n": 60,
+        "recall@5": 0.7667,
+        "mrr": 0.7583
+      },
+      "数值型": {
+        "n": 50,
+        "recall@5": 0.66,
+        "mrr": 0.5933
+      },
+      "跨页型": {
+        "n": 40,
+        "recall@5": 0.5375,
+        "mrr": 0.6458
+      }
+    }
+  },
+  "divergence_count": 6,
+  "divergences": [
+    {
+      "id": "G052",
+      "type": "跨页型",
+      "question": "宁德时代2025年P177–P178 固定资产中「固定资产」的金额是多少（跨页核对）？",
+      "evidence_pages": [
+        177,
+        178
+      ],
+      "reason": "boost1_hit_boost3_miss"
+    },
+    {
+      "id": "G074",
+      "type": "数值型",
+      "question": "宁德时代2025年经营活动产生的现金流量净额同比增长率是多少？",
+      "evidence_pages": [
+        11
+      ],
+      "reason": "boost1_hit_boost3_miss"
+    },
+    {
+      "id": "G083",
+      "type": "数值型",
+      "question": "宁德时代2025年经营活动产生的现金流量净额同比增长率是多少？",
+      "evidence_pages": [
+        11
+      ],
+      "reason": "boost1_hit_boost3_miss"
+    },
+    {
+      "id": "G092",
+      "type": "数值型",
+      "question": "宁德时代2025年经营活动产生的现金流量净额同比增长率是多少？",
+      "evidence_pages": [
+        11
+      ],
+      "reason": "boost1_hit_boost3_miss"
+    },
+    {
+      "id": "G101",
+      "type": "数值型",
+      "question": "宁德时代2025年经营活动产生的现金流量净额同比增长率是多少？",
+      "evidence_pages": [
+        11
+      ],
+      "reason": "boost1_hit_boost3_miss"
+    },
+    {
+      "id": "G110",
+      "type": "数值型",
+      "question": "宁德时代2025年经营活动产生的现金流量净额同比增长率是多少？",
+      "evidence_pages": [
+        11
+      ],
+      "reason": "boost1_hit_boost3_miss"
+    }
+  ]
+}
