@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  background: #f5f5f5;
+  color: #1a1a1a;
+}
+
+/* ===== 年报问答页 ===== */
+.report-app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 960px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.05);
+}
+
+.report-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px 28px;
+  border-bottom: 1px solid #e6e8ef;
+  background: linear-gradient(135deg, #0f3d6e, #1565c0);
+  color: #fff;
+}
+.report-header h1 { font-size: 20px; margin-bottom: 6px; }
+.report-header p { font-size: 13px; opacity: 0.85; }
+
+.report-key-area { display: flex; align-items: center; gap: 10px; }
+.report-key-status {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  white-space: nowrap;
+}
+.report-key-status.is-set { background: rgba(76, 175, 80, 0.28); }
+.report-key-area button {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 6px;
+  background: transparent;
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.report-key-area button:hover { background: rgba(255, 255, 255, 0.15); }
+
+.report-settings {
+  padding: 14px 28px;
+  border-bottom: 1px solid #e6e8ef;
+  background: #f4f8fd;
+}
+.report-settings label { display: block; font-size: 13px; font-weight: 600; color: #0f3d6e; margin-bottom: 8px; }
+.report-settings-row { display: flex; gap: 8px; }
+.report-settings-row input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+  font-size: 13px;
+}
+.report-settings-row button {
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+  background: #fff;
+  color: #1558a0;
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.report-settings-row button:first-of-type { background: #1565c0; border-color: #1565c0; color: #fff; }
+.report-settings-row button:hover { opacity: 0.85; }
+.report-settings-hint { font-size: 12px; color: #777; margin-top: 8px; }
+
+.report-thread {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 28px;
+}
+
+.report-welcome { text-align: center; margin-top: 60px; color: #555; }
+.report-welcome h2 { font-size: 18px; margin-bottom: 20px; }
+.report-samples { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.report-samples button {
+  padding: 10px 16px;
+  border: 1px solid #c8d6e5;
+  border-radius: 20px;
+  background: #f4f8fd;
+  color: #1558a0;
+  cursor: pointer;
+  font-size: 13px;
+}
+.report-samples button:hover { background: #e3eefb; }
+.report-samples button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.report-turn { margin-bottom: 24px; }
+.report-question {
+  font-weight: 600;
+  color: #0f3d6e;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  background: #eef4fb;
+  border-radius: 8px;
+}
+
+.report-answer { padding: 14px 16px; border: 1px solid #e2e6ee; border-radius: 8px; }
+.report-answer-meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: #666; margin-bottom: 10px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-weight: 600; }
+.badge-ok { background: #e6f4ea; color: #1b7a3d; }
+.badge-refuse { background: #fdecea; color: #b3261e; }
+.report-trace { margin-left: auto; font-family: monospace; color: #999; }
+.report-answer-text { line-height: 1.7; color: #1a1a1a; white-space: pre-wrap; }
+.report-refused { background: #fff4f2; border-color: #f3c1bb; color: #8c1d18; }
+
+.report-evidence { margin-top: 14px; border-top: 1px dashed #d8dee8; padding-top: 10px; }
+.report-evidence-title { font-size: 13px; font-weight: 600; color: #555; }
+.report-evidence-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+  color: #444;
+  padding: 8px 10px;
+  background: #f7f9fc;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+.report-evidence-id {
+  font-family: monospace;
+  font-weight: 700;
+  color: #1558a0;
+  background: #e3eefb;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.report-evidence-section { color: #777; flex-basis: 100%; }
+.report-evidence-quote {
+  flex-basis: 100%;
+  color: #666;
+  font-style: italic;
+  border-left: 3px solid #c8d6e5;
+  padding-left: 8px;
+  margin-top: 4px;
+}
+
+.report-retrieval { margin-top: 12px; }
+.report-retrieval-toggle {
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+  background: #fff;
+  color: #1558a0;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.report-retrieval-toggle:hover { background: #e3eefb; }
+.report-retrieval-panel {
+  margin-top: 10px;
+  padding: 12px;
+  background: #f8fafc;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+}
+.report-retrieval-note { font-size: 12px; color: #777; margin-bottom: 10px; line-height: 1.6; }
+.report-retrieval-empty {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.6;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px dashed #d8dee8;
+  border-radius: 6px;
+}
+.report-retrieval-item {
+  border-top: 1px solid #e2e6ee;
+  padding: 10px 0;
+}
+.report-retrieval-item:first-of-type { border-top: none; padding-top: 0; }
+.report-retrieval-head { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; color: #555; }
+.report-retrieval-section { font-size: 12px; color: #777; margin: 6px 0 8px; }
+.report-retrieval-block { margin-top: 8px; }
+.report-retrieval-label { font-size: 12px; font-weight: 600; color: #444; margin-bottom: 4px; }
+.report-retrieval-block pre {
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid #e2e6ee;
+  border-radius: 6px;
+  color: #333;
+}
+
+.report-input-bar {
+  display: flex;
+  gap: 10px;
+  padding: 16px 28px;
+  border-top: 1px solid #e6e8ef;
+  background: #fafbfd;
+}
+.report-input-bar input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #c8d6e5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.report-input-bar button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #1565c0;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.report-input-bar button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+body:has(.report-app) { background: #eef1f6; }

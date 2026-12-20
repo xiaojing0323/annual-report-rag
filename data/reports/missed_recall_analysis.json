@@ -1,0 +1,651 @@
+{
+  "source_run": "report_eval_v2_rewrite_diagnosed_focusw2.json",
+  "missed_count": 21,
+  "verdict_counts": {
+    "page_and_section_ok": 21
+  },
+  "items": [
+    {
+      "question_id": "G004",
+      "question": "宁德时代2025年年报中「应收账款」的期末余额是多少？",
+      "type": "事实型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": "年报",
+      "focus_terms": [
+        "应收账款"
+      ],
+      "queries": [
+        "宁德时代2025年年报中「应收账款」的期末余额是多少？",
+        "宁德时代 2025年 宁德时代2025年年报中「应收账款」的期末余额是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G007",
+      "question": "宁德时代2025年年报中「其他应收款」的期末余额是多少？",
+      "type": "事实型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": "年报",
+      "focus_terms": [
+        "其他应收款"
+      ],
+      "queries": [
+        "宁德时代2025年年报中「其他应收款」的期末余额是多少？",
+        "宁德时代 2025年 宁德时代2025年年报中「其他应收款」的期末余额是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G009",
+      "question": "宁德时代2025年年报中「存货」的期末余额是多少？",
+      "type": "事实型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": "年报",
+      "focus_terms": [
+        "存货"
+      ],
+      "queries": [
+        "宁德时代2025年年报中「存货」的期末余额是多少？",
+        "宁德时代 2025年 宁德时代2025年年报中「存货」的期末余额是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G016",
+      "question": "宁德时代2025年年报中「其他权益工具投资」的期末余额是多少？",
+      "type": "事实型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": "年报",
+      "focus_terms": [
+        "其他权益工具投资"
+      ],
+      "queries": [
+        "宁德时代2025年年报中「其他权益工具投资」的期末余额是多少？",
+        "宁德时代 2025年 宁德时代2025年年报中「其他权益工具投资」的期末余额是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G024",
+      "question": "宁德时代2025年年报中「递延所得税资产」的期末余额是多少？",
+      "type": "事实型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": "年报",
+      "focus_terms": [
+        "递延所得税资产"
+      ],
+      "queries": [
+        "宁德时代2025年年报中「递延所得税资产」的期末余额是多少？",
+        "宁德时代 2025年 宁德时代2025年年报中「递延所得税资产」的期末余额是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 112,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 3,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动资产"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G076",
+      "question": "宁德时代2025年货币资金是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年货币资金是多少？",
+        "宁德时代 2025年 宁德时代2025年货币资金是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G077",
+      "question": "宁德时代2025年固定资产是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年固定资产是多少？",
+        "宁德时代 2025年 宁德时代2025年固定资产是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 112,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 3,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动资产"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G078",
+      "question": "宁德时代2025年应收账款是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年应收账款是多少？",
+        "宁德时代 2025年 宁德时代2025年应收账款是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G085",
+      "question": "宁德时代2025年货币资金是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年货币资金是多少？",
+        "宁德时代 2025年 宁德时代2025年货币资金是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G086",
+      "question": "宁德时代2025年固定资产是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年固定资产是多少？",
+        "宁德时代 2025年 宁德时代2025年固定资产是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 112,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 3,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动资产"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G087",
+      "question": "宁德时代2025年应收账款是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年应收账款是多少？",
+        "宁德时代 2025年 宁德时代2025年应收账款是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G094",
+      "question": "宁德时代2025年货币资金是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年货币资金是多少？",
+        "宁德时代 2025年 宁德时代2025年货币资金是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G095",
+      "question": "宁德时代2025年固定资产是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年固定资产是多少？",
+        "宁德时代 2025年 宁德时代2025年固定资产是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 112,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 3,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动资产"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G096",
+      "question": "宁德时代2025年应收账款是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年应收账款是多少？",
+        "宁德时代 2025年 宁德时代2025年应收账款是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G103",
+      "question": "宁德时代2025年货币资金是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年货币资金是多少？",
+        "宁德时代 2025年 宁德时代2025年货币资金是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G104",
+      "question": "宁德时代2025年固定资产是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年固定资产是多少？",
+        "宁德时代 2025年 宁德时代2025年固定资产是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 112,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 3,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动资产"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "G105",
+      "question": "宁德时代2025年应收账款是多少？",
+      "type": "数值型",
+      "parsed_company": "宁德时代",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [],
+      "queries": [
+        "宁德时代2025年应收账款是多少？",
+        "宁德时代 2025年 宁德时代2025年应收账款是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "宁德时代_2025_年报.pdf",
+          "page": 111,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "V2-003",
+      "question": "比亚迪2025年年报合并资产负债表中「其他权益工具投资」的期末余额是多少？",
+      "type": "事实型",
+      "parsed_company": "比亚迪",
+      "parsed_year": 2025,
+      "parsed_doc_type": "年报",
+      "focus_terms": [
+        "其他权益工具投资"
+      ],
+      "queries": [
+        "比亚迪2025年年报合并资产负债表中「其他权益工具投资」的期末余额是多少？",
+        "比亚迪 2025年 比亚迪2025年年报合并资产负债表中「其他权益工具投资」的期末余额是多少？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 123,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任（续）"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "V2-013",
+      "question": "比亚迪2025年合并资产负债表中「其他权益工具投资」的金额是多少（跨页核对）？",
+      "type": "跨页型",
+      "parsed_company": "比亚迪",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [
+        "其他权益工具投资"
+      ],
+      "queries": [
+        "比亚迪2025年合并资产负债表中「其他权益工具投资」的金额是多少（跨页核对）？",
+        "比亚迪 2025年 比亚迪2025年合并资产负债表中「其他权益工具投资」的金额是多少（跨页核对）？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 123,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任（续）"
+          ],
+          "verdict": "page_and_section_ok"
+        },
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 124,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 4,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动负债"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "V2-016",
+      "question": "比亚迪2025年合并资产负债表中「固定资产」的金额是多少（跨页核对）？",
+      "type": "跨页型",
+      "parsed_company": "比亚迪",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [
+        "固定资产"
+      ],
+      "queries": [
+        "比亚迪2025年合并资产负债表中「固定资产」的金额是多少（跨页核对）？",
+        "比亚迪 2025年 比亚迪2025年合并资产负债表中「固定资产」的金额是多少（跨页核对）？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 123,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任（续）"
+          ],
+          "verdict": "page_and_section_ok"
+        },
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 124,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 4,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动负债"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    },
+    {
+      "question_id": "V2-019",
+      "question": "比亚迪2025年合并资产负债表中「无形资产」的金额是多少（跨页核对）？",
+      "type": "跨页型",
+      "parsed_company": "比亚迪",
+      "parsed_year": 2025,
+      "parsed_doc_type": null,
+      "focus_terms": [
+        "无形资产"
+      ],
+      "queries": [
+        "比亚迪2025年合并资产负债表中「无形资产」的金额是多少（跨页核对）？",
+        "比亚迪 2025年 比亚迪2025年合并资产负债表中「无形资产」的金额是多少（跨页核对）？"
+      ],
+      "overall": "page_and_section_ok",
+      "evidence": [
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 123,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 6,
+          "index_sections": [
+            "二、财务报表",
+            "二、财务报表 / 1、合并资产负债表",
+            "六、注册会计师对财务报表审计的责任（续）"
+          ],
+          "verdict": "page_and_section_ok"
+        },
+        {
+          "doc": "比亚迪_2025_年报.pdf",
+          "page": 124,
+          "section": "二、财务报表 / 1、合并资产负债表",
+          "index_hits": 4,
+          "index_sections": [
+            "二、财务报表 / 1、合并资产负债表",
+            "流动负债",
+            "非流动负债"
+          ],
+          "verdict": "page_and_section_ok"
+        }
+      ]
+    }
+  ]
+}

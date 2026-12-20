@@ -1,0 +1,109 @@
+{
+  "mode": "all-annual",
+  "collection": "report_chunks_bge_m3",
+  "vector_dim": 1024,
+  "annual_count": 6,
+  "succeeded": 6,
+  "failed": 0,
+  "collection_count": 4561,
+  "reports": [
+    {
+      "pdf": "宁德时代_2023_年报.pdf",
+      "company": "宁德时代",
+      "fiscal_year": 2023,
+      "unit": "万元",
+      "pages": 231,
+      "parent_pages": "P115-P117",
+      "appendix_tables": [
+        "固定资产 P150-P151",
+        "固定资产 P178-P179",
+        "其他综合收益 P194-P195"
+      ],
+      "children": 65,
+      "embedded": 0,
+      "skipped": 7,
+      "status": "ok"
+    },
+    {
+      "pdf": "宁德时代_2024_年报.pdf",
+      "company": "宁德时代",
+      "fiscal_year": 2024,
+      "unit": "千元",
+      "pages": 229,
+      "parent_pages": "P114-P116",
+      "appendix_tables": [
+        "固定资产 P178-P179",
+        "其他综合收益 P195-P196"
+      ],
+      "children": 60,
+      "embedded": 0,
+      "skipped": 7,
+      "status": "ok"
+    },
+    {
+      "pdf": "宁德时代_2025_年报.pdf",
+      "company": "宁德时代",
+      "fiscal_year": 2025,
+      "unit": "千元",
+      "pages": 232,
+      "parent_pages": "P111-P113",
+      "appendix_tables": [
+        "固定资产 P146-P147",
+        "固定资产 P177-P178",
+        "其他综合收益 P193-P194"
+      ],
+      "children": 69,
+      "embedded": 0,
+      "skipped": 7,
+      "status": "ok"
+    },
+    {
+      "pdf": "比亚迪_2023_年报.pdf",
+      "company": "比亚迪",
+      "fiscal_year": 2023,
+      "unit": "元",
+      "pages": 266,
+      "parent_pages": "P138-P145",
+      "appendix_tables": [],
+      "children": 7,
+      "embedded": 0,
+      "skipped": 7,
+      "status": "ok"
+    },
+    {
+      "pdf": "比亚迪_2024_年报.pdf",
+      "company": "比亚迪",
+      "fiscal_year": 2024,
+      "unit": "元",
+      "pages": 290,
+      "parent_pages": "P142-P150",
+      "appendix_tables": [
+        "固定资产 P169-P170",
+        "固定资产 P204-P205",
+        "其他综合收益 P226-P227"
+      ],
+      "children": 20,
+      "embedded": 0,
+      "skipped": 7,
+      "status": "ok"
+    },
+    {
+      "pdf": "比亚迪_2025_年报.pdf",
+      "company": "比亚迪",
+      "fiscal_year": 2025,
+      "unit": "元",
+      "pages": 268,
+      "parent_pages": "P123-P131",
+      "appendix_tables": [
+        "固定资产 P150-P151",
+        "固定资产 P184-P185",
+        "其他综合收益 P207-P208"
+      ],
+      "children": 21,
+      "embedded": 0,
+      "skipped": 7,
+      "status": "ok"
+    }
+  ],
+  "failures": []
+}

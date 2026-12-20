@@ -1,0 +1,10 @@
+{
+  "pdf": "宁德时代_2025_年报.pdf",
+  "collection": "report_chunks_bge_m3",
+  "vector_dim": 1024,
+  "collection_count": 7,
+  "doc_id": "6ae82c10-f6d4-5ef4-a4dc-11069c17908e",
+  "total": 7,
+  "embedded": 7,
+  "skipped": 0
+}

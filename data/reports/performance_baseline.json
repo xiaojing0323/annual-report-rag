@@ -1,0 +1,20 @@
+{
+  "source": "真实 /api/ask trace（BGE-M3 + Qdrant + 真实 LLM）",
+  "sample_size": 25,
+  "questions": [
+    "宁德时代2025固定资产",
+    "宁德时代2025合并资产负债表货币资金",
+    "宁德时代2025应收账款",
+    "宁德时代2025营业收入",
+    "宁德时代2025净利润"
+  ],
+  "p50_latency_ms": 1451.93,
+  "p95_latency_ms": 2305.24,
+  "client_wallclock_avg_ms": 1666.48,
+  "avg_prompt_tokens": 6188.6,
+  "avg_completion_tokens": 142.52,
+  "avg_cost_yuan": 0.000662,
+  "total_cost_yuan": 0.016539,
+  "pricing_note": "按 DEFAULT_PRICING（元/1K token）与响应 usage 真实 token 计算",
+  "collected_at": "2026-12-16T19:55:39"
+}

@@ -1,0 +1,220 @@
+{
+  "source": "真实 Qdrant + 真实 LLM（OpenAICompatibleClient）",
+  "model": "deepseek-flash",
+  "mode": "numeric_sample",
+  "sample_size": 4,
+  "strategies": [
+    "full_parent",
+    "sub_only",
+    "header_plus_sub",
+    "adaptive"
+  ],
+  "summary": {
+    "full_parent": {
+      "n": 4,
+      "avg_prompt_tokens": 5385.0,
+      "avg_faithfulness": 1.0,
+      "numeric_n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "unit_ok": 4,
+      "unit_accuracy": 1.0
+    },
+    "sub_only": {
+      "n": 4,
+      "avg_prompt_tokens": 1576.2,
+      "avg_faithfulness": 1.0,
+      "numeric_n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "unit_ok": 4,
+      "unit_accuracy": 1.0
+    },
+    "header_plus_sub": {
+      "n": 4,
+      "avg_prompt_tokens": 1805.2,
+      "avg_faithfulness": 1.0,
+      "numeric_n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "unit_ok": 4,
+      "unit_accuracy": 1.0
+    },
+    "adaptive": {
+      "n": 4,
+      "avg_prompt_tokens": 2141.8,
+      "avg_faithfulness": 1.0,
+      "numeric_n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "unit_ok": 4,
+      "unit_accuracy": 1.0
+    }
+  },
+  "records": [
+    {
+      "id": "G001",
+      "type": "事实型",
+      "question": "宁德时代2025年年报中「货币资金」的期末余额是多少？",
+      "gold": "货币资金期末余额为333,512,927千元。",
+      "has_gold_number": true,
+      "strategies": {
+        "full_parent": {
+          "prompt_tokens": 3661,
+          "prompt_chars": 6551,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"宁德时代2025年年报合并资产负债表中，「货币资金」期末余额为333,512,927千元。\",\"source_ids\":[\"S1\",\"S5\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "sub_only": {
+          "prompt_tokens": 1605,
+          "prompt_chars": 2757,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"根据合并资产负债表，宁德时代2025年12月31日「货币资金」的期末余额为333,512,927千元。\", \"source_ids\": [\"S1\", \"S2\"]}, {\"text\": \"合并财务报表项目注释中「货币资金」的合计期末余额也是333,512,927千元，与合并资产负债表一致。\", \"source_ids\": [\"S5\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "header_plus_sub": {
+          "prompt_tokens": 1832,
+          "prompt_chars": 3162,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"宁德时代2025年合并资产负债表显示，货币资金期末余额为333,512,927千元（约3335.13亿元），期初余额为303,511,993千元。\", \"source_ids\": [\"S1\"]}, {\"text\": \"合并财务报表项目注释中货币资金的明细合计亦为期末余额333,512,927千元，其中银行存款305,992,667千元、其他货币资金27,519,824千元、库存现金435千元。\", \"source_ids\": [\"S5\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "adaptive": {
+          "prompt_tokens": 2736,
+          "prompt_chars": 4836,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"宁德时代2025年12月31日合并资产负债表中的「货币资金」期末余额为333,512,927千元。\",\"source_ids\":[\"S1\",\"S2\"]},{\"text\":\"该期末余额由库存现金435千元、银行存款305,992,667千元和其他货币资金27,519,824千元构成，合计333,512,927千元。\",\"source_ids\":[\"S5\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        }
+      }
+    },
+    {
+      "id": "V2-001",
+      "type": "事实型",
+      "question": "比亚迪2025年年报合并资产负债表中「长期应收款」的期末余额是多少？",
+      "gold": "长期应收款期末余额为13,056,606元。",
+      "has_gold_number": true,
+      "strategies": {
+        "full_parent": {
+          "prompt_tokens": 9326,
+          "prompt_chars": 16495,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"比亚迪2025年年报合并资产负债表显示，2025年12月31日「长期应收款」的期末余额为13,056,606元（上年末为10,206,134元）。\", \"source_ids\": [\"S1\", \"S3\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "sub_only": {
+          "prompt_tokens": 1880,
+          "prompt_chars": 3240,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"比亚迪2025年年报合并资产负债表中「长期应收款」的期末余额为13,056,606元。\",\"source_ids\":[\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "header_plus_sub": {
+          "prompt_tokens": 2124,
+          "prompt_chars": 3643,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"根据S1，合并资产负债表中「长期应收款」2025年12月31日的期末余额为13,056,606元。\",\"source_ids\":[\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "adaptive": {
+          "prompt_tokens": 1880,
+          "prompt_chars": 3240,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"比亚迪2025年年报合并资产负债表中「长期应收款」的期末余额为13,056,606元。\",\"source_ids\":[\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        }
+      }
+    },
+    {
+      "id": "G002",
+      "type": "事实型",
+      "question": "宁德时代2025年年报中「交易性金融资产」的期末余额是多少？",
+      "gold": "交易性金融资产期末余额为58,993,528千元。",
+      "has_gold_number": true,
+      "strategies": {
+        "full_parent": {
+          "prompt_tokens": 3211,
+          "prompt_chars": 5763,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"根据合并资产负债表，宁德时代2025年末「交易性金融资产」期末余额为58,993,528千元。\", \"source_ids\": [\"S1\"]}, {\"text\": \"合并财务报表项目注释中「交易性金融资产」期末余额同样为58,993,528千元，全部为银行理财产品及结构性存款（S4）；持续的公允价值计量附注中该金额也为58,993,528千元（S5）。\", \"source_ids\": [\"S4\", \"S5\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "sub_only": {
+          "prompt_tokens": 1155,
+          "prompt_chars": 1969,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"宁德时代2025年年报合并资产负债表中「交易性金融资产」期末余额为58,993,528千元。\",\"source_ids\":[\"S1\",\"S4\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "header_plus_sub": {
+          "prompt_tokens": 1360,
+          "prompt_chars": 2326,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"宁德时代2025年年报合并资产负债表中，交易性金融资产的期末余额为58,993,528千元。\", \"source_ids\": [\"S1\", \"S4\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "adaptive": {
+          "prompt_tokens": 2286,
+          "prompt_chars": 4048,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"宁德时代2025年年报合并资产负债表中，交易性金融资产的期末余额为58,993,528千元。\",\"source_ids\":[\"S1\",\"S2\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        }
+      }
+    },
+    {
+      "id": "V2-002",
+      "type": "事实型",
+      "question": "比亚迪2025年年报合并资产负债表中「长期股权投资」的期末余额是多少？",
+      "gold": "长期股权投资期末余额为21,781,418元。",
+      "has_gold_number": true,
+      "strategies": {
+        "full_parent": {
+          "prompt_tokens": 5342,
+          "prompt_chars": 9522,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"比亚迪2025年年度报告合并资产负债表中，「长期股权投资」的期末余额（2025年12月31日）为21,781,418元。\", \"source_ids\": [\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "sub_only": {
+          "prompt_tokens": 1665,
+          "prompt_chars": 2971,
+          "answer": "{\"status\": \"answered\", \"sentences\": [{\"text\": \"根据合并资产负债表，比亚迪2025年12月31日「长期股权投资」期末余额为21,781,418元（上年同期为19,082,496元）。\", \"source_ids\": [\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "header_plus_sub": {
+          "prompt_tokens": 1905,
+          "prompt_chars": 3375,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"比亚迪2025年合并资产负债表中「长期股权投资」的期末余额为21,781,418元。\",\"source_ids\":[\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        },
+        "adaptive": {
+          "prompt_tokens": 1665,
+          "prompt_chars": 2971,
+          "answer": "{\"status\":\"answered\",\"sentences\":[{\"text\":\"比亚迪2025年年报合并资产负债表中「长期股权投资」的期末余额为21,781,418元。\",\"source_ids\":[\"S1\"]}]}",
+          "faithfulness": 1.0,
+          "correct": true,
+          "unit_ok": true
+        }
+      }
+    }
+  ]
+}

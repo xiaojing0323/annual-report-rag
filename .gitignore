@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+
+# 本地数据与索引
+data/app.db
+data/app.db-*
+data/index/
+data/model_cache/
+data/models/
+# 已清空的法律语料目录，保留忽略避免误提交
+data/raw/
+data/normalized/
+data/chunks/
+# backend 下任何 data 残留（代码与容器都使用项目根 data/）
+backend/data/
+
+# 评测产物
+data/evaluation/runs/
+evaluation/results/*
+!evaluation/results/.gitkeep
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 根目录临时 node_modules（用于一次性脚本如 render_diagrams.mjs）
+node_modules/
+/package.json
+/package-lock.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 日志与缓存
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
